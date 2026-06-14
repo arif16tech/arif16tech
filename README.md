@@ -2,10 +2,10 @@
 <h3 align="center">Full Stack Developer | MERN Stack Developer | Backend Enthusiast</h3>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
-  <a href="YOUR_PORTFOLIO_URL">Portfolio</a> •
-  <a href="YOUR_LEETCODE_URL">LeetCode</a> •
-  <a href="YOUR_GITHUB_URL">GitHub</a>
+  <a href="https://www.linkedin.com/in/arif16tech">LinkedIn</a> •
+  <a href="https://arif16tech.vercel.app">Portfolio</a> •
+  <a href="https://leetcode.com/u/arifmalik16t">LeetCode</a> •
+  <a href="https://github.com/arif16tech">GitHub</a>
 </p>
 
 ---
@@ -97,22 +97,6 @@ Full Stack E-Commerce Platform
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ## 🏆 LeetCode & DSA
 
 - Solving Data Structures & Algorithms in Java
@@ -125,9 +109,9 @@ Full Stack E-Commerce Platform
 
 📧 arifmalik16t@gmail.com
 
-💼 LinkedIn: YOUR_LINKEDIN_URL
+💼 LinkedIn: https://www.linkedin.com/in/arif16tech
 
-🌐 Portfolio: YOUR_PORTFOLIO_URL
+🌐 Portfolio: https://arif16tech.vercel.app
 
 ---
 
