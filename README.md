@@ -1,51 +1,134 @@
-# Hi there, I'm Mohammad Arif 👋
+<h1 align="center">Hi 👋, I'm Mohammad Arif</h1>
+<h3 align="center">Full Stack Developer | MERN Stack Developer | Backend Enthusiast</h3>
 
-### Backend-Focused Full-Stack Developer
-
-I am a 3rd-year Computer Science engineering student specializing in building scalable, production-ready web applications. I love architecting robust backends, integrating AI functionalities, and creating seamless user experiences.
-
----
-
-### 🚀 What I'm Doing
-* 💻 Actively building complex MERN stack applications with modern tools like Vite and Tailwind CSS.
-* 🤖 Exploring AI integration in web apps, specifically using the Google Gemini API.
-* ⚙️ Deep diving into system design, JWT token rotation, secure authentication, and real-time communication.
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
+  <a href="YOUR_PORTFOLIO_URL">Portfolio</a> •
+  <a href="YOUR_LEETCODE_URL">LeetCode</a> •
+  <a href="YOUR_GITHUB_URL">GitHub</a>
+</p>
 
 ---
 
-### 🛠️ Tech Stack
+## 🚀 About Me
 
-**Languages & Frameworks:**
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+💻 Full Stack Developer specializing in the MERN Stack
 
-**Databases & Tools:**
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+🔐 Passionate about Backend Development, Authentication Systems, APIs, and Database Design
 
----
+🤖 Currently building AI-powered applications using Gemini API
 
-### 🏆 Featured Projects
+📚 Strong foundation in Data Structures & Algorithms using Java
 
-* **[ResumeAI Coach](link-to-your-repo):** An AI-powered platform utilizing the Gemini API for real-time ATS scoring, keyword gap analysis, and interview preparation.
-* **[ChatApp](link-to-your-repo):** A real-time MERN application featuring 1-to-1/group messaging, online status, and secure JWT authentication via Socket.IO.
-* **[StyleStore](link-to-your-repo):** A full-stack e-commerce platform with Redux Toolkit, role-based access control, and Stripe payment integration.
+🌱 Learning Advanced Backend Architecture, System Design, and Agentic AI
+
+🎯 Goal: Become a Backend-Focused Full Stack Engineer
 
 ---
 
-### 📊 GitHub Stats
+## 🛠️ Tech Stack
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radium" alt="GitHub Stats" />
-</div>
+### Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)
+
+### Backend
+
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![ExpressJS](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+
+### Database
+
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Tools & Cloud
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 ---
 
-### 📫 Let's Connect
-* **LinkedIn:** [Your Name](link-to-your-linkedin)
-* **Portfolio:** [Your Portfolio Website](link-to-your-portfolio)
+## 🔥 Featured Projects
+
+### 🤖 ResumeAI Coach
+AI-Powered Resume Analyzer & Interview Preparation Platform
+
+✅ ATS Score Analysis  
+✅ Keyword Gap Detection  
+✅ Google Gemini Integration  
+✅ Mock Interviews  
+✅ JWT + Google OAuth + OTP Authentication
+
+---
+
+### 💬 ChatApp
+Real-Time MERN Chat Application
+
+✅ Socket.IO Real-Time Messaging  
+✅ Group Chats  
+✅ Typing Indicators  
+✅ Online Status  
+✅ Media Sharing  
+✅ JWT + OAuth Authentication
+
+---
+
+### 🛒 StyleStore
+Full Stack E-Commerce Platform
+
+✅ Stripe Payments  
+✅ Admin Dashboard  
+✅ Inventory Management  
+✅ Role Based Access Control  
+✅ Redux Toolkit
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🏆 LeetCode & DSA
+
+- Solving Data Structures & Algorithms in Java
+- Focused on Problem Solving & Interview Preparation
+- Regular LeetCode Practice
+
+---
+
+## 🤝 Let's Connect
+
+📧 arifmalik16t@gmail.com
+
+💼 LinkedIn: YOUR_LINKEDIN_URL
+
+🌐 Portfolio: YOUR_PORTFOLIO_URL
+
+---
+
+⭐ If you like my work, consider starring my repositories.
